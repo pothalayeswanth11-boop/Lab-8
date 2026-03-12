@@ -1,0 +1,18 @@
+.footer {
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.footer.light {
+    background-color: #f8f9fa;
+    color: #666;
+}
+
+.footer.dark {
+    border-top-color: #444;
+    background-color: #333;
+    color: #aaa;
+}
